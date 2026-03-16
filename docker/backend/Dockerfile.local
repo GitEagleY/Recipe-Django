@@ -33,7 +33,7 @@ COPY . /app/
 RUN mkdir -p /app/media /app/staticfiles
 
 # Run entrypoint
-COPY ../docker/backend/entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh
+# COPY ../docker/backend/entrypoint.sh /entrypoint.sh
+RUN chmod +x /app/docker/backend/entrypoint.sh
 
 ENTRYPOINT ["/entrypoint.sh"]
